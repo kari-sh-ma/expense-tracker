@@ -1,0 +1,4 @@
+streamlit
+pandas
+matplotlib
+git commit -m "Initial project commit"

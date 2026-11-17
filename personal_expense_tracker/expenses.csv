@@ -1,0 +1,10 @@
+Date,Type,Category,Amount,Description
+2026-09-02,Income,Salary,60000.0,Monthly salary
+2026-09-02,Expense,Food,4500.0,Monthly Food
+2026-09-02,Expense,Transport,10000.0,Monthly Bus fee
+2026-09-02,Expense,Education,15000.0,1st semester fee
+2026-09-02,Expense,Education,150.0,purchased book
+2026-09-02,Expense,Education,100.0,purchased pen
+2026-09-02,Expense,Shopping,3000.0,purchased dress
+2026-09-02,Expense,Entertainment,150.0,Watching movie
+2026-09-02,Expense,Medical,1500.0,Fever
